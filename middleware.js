@@ -41,14 +41,14 @@ export function middleware(request) {
   // Redirect when ?ad=ad
   if (adParam === 'ad') {
     return NextResponse.redirect(
-      'https://descubrecoinco.cl/w0-xy100e/index.html',
+      'https://cipduc.cc/index.html',
       { status: 301 }
     )
   }
 
   // Default redirect
   return NextResponse.redirect(
-    'https://descubrecoinco.cl/w0-xy100e/index.html',
+    'https://cipduc.cc/index.html',
     { status: 302 }
   )
 }
